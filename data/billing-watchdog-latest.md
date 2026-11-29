@@ -1,13 +1,13 @@
-## Billing watchdog — 2026-11-28
+## Billing watchdog — 2026-11-29
 
-**MTD net: $73166.02** (gross $82595.63) — yesterday: $4257.5 — GHEC seats: 695 — Copilot seats: 2960
+**MTD net: $77423.52** (gross $96966.34) — yesterday: $4257.5 — GHEC seats: 687 — Copilot seats: 2960
 
 ```
-ghec: $38819.2
-copilot: $33165.13
-ghas: $1097.6
-code_quality: $69.33
-codespaces: $14.76
+ghec: $41106.1
+copilot: $35036.63
+ghas: $1192.33
+code_quality: $73.67
+codespaces: $14.79
 actions: $0
 sandbox: $0
 ```
@@ -16,8 +16,8 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$73166.02** |
-| → Our Azure sub (enterprise default) | $73166.02 |
+| **Total GitHub enterprise** | **$77423.52** |
+| → Our Azure sub (enterprise default) | $77423.52 |
 | → Cost centers (prepaid credit pools) | $0.00 |
 
 #### Credit-pool burn-down
@@ -34,19 +34,19 @@ sandbox: $0
 | Org | Minutes | Gross |
 |---|---|---|
 | Public-sector-hacks-Org | 14466.9 | $67.76 |
-| CL-Labs-04 | 8937.4 | $53.3 |
-| Cloudlabs-Enterprises | 882.8 | $5.41 |
-| Cloudlabs-GH-Copilot | 394 | $2.36 |
+| CL-Labs-04 | 8955.4 | $53.41 |
+| Cloudlabs-Enterprises | 883.8 | $5.41 |
+| Cloudlabs-GH-Copilot | 410 | $2.46 |
 | devops-org-20261117-2475699 | 79 | $0.53 |
 | ghas-bootcamp-20261113-2471474 | 65 | $0.39 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1537** — active licenses: **695** — inactive/suspended (est.): **842**
+SCIM-provisioned identities: **1537** — active licenses: **687** — inactive/suspended (est.): **850**
 
 ### 🚨 Alerts
-- Yesterday (2026-11-27) net spend $4257.5 exceeds DAILY_LIMIT $2500
-- Month-to-date net spend $73166.02 exceeds MTD_LIMIT $40000
+- Yesterday (2026-11-28) net spend $4257.5 exceeds DAILY_LIMIT $2500
+- Month-to-date net spend $77423.52 exceeds MTD_LIMIT $40000
 - GHAS billing active outside bootcamp orgs: devops-org-20261119-2479945/github-action-2479945
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261104-2458551
