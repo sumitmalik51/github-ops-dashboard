@@ -1,11 +1,11 @@
-## Billing watchdog — 2026-12-02
+## Billing watchdog — 2026-12-03
 
-**MTD net: $637.81** (gross $1766.11) — yesterday: $502.26 — GHEC seats: 257 — Copilot seats: 467
+**MTD net: $1626.55** (gross $3173.95) — yesterday: $901.9 — GHEC seats: 215 — Copilot seats: 755
 
 ```
-ghec: $344.81
-copilot: $292.35
-code_quality: $0.65
+ghec: $876.58
+copilot: $748.35
+code_quality: $1.61
 actions: $0
 sandbox: $0
 ```
@@ -14,8 +14,8 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$637.81** |
-| → Our Azure sub (enterprise default) | $637.81 |
+| **Total GitHub enterprise** | **$1626.55** |
+| → Our Azure sub (enterprise default) | $1626.55 |
 | → Cost centers (prepaid credit pools) | $0.00 |
 
 #### Credit-pool burn-down
@@ -31,20 +31,20 @@ sandbox: $0
 
 | Org | Minutes | Gross |
 |---|---|---|
-| CL-Labs-04 | 2437 | $14.62 |
-| Cloudlabs-GH-Copilot | 21 | $0.13 |
-| Cloudlabs-Enterprises | 3 | $0.02 |
+| CL-Labs-04 | 3680 | $22.08 |
+| Cloudlabs-Enterprises | 47 | $0.28 |
+| Cloudlabs-GH-Copilot | 31 | $0.19 |
+| ghas-bootcamp-20261202-2498099 | 4 | $0.02 |
 | CL-odl-user-2459088 | 0 | $0 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1418** — active licenses: **257** — inactive/suspended (est.): **1161**
+SCIM-provisioned identities: **1506** — active licenses: **215** — inactive/suspended (est.): **1291**
 
 ### 🚨 Alerts
-- Anomaly: copilot spent $228.61 yesterday vs $0/day 7-day average (>2x)
-- Anomaly: ghec spent $273 yesterday vs $0/day 7-day average (>2x)
-- GHEC license consumption grew by 212 since last run (45 -> 257) — a large lab may have onboarded (~$4452/mo run-rate)
-- Copilot seats grew by 426 since last run (41 -> 467) (~$8094/mo run-rate)
+- Anomaly: copilot spent $415.55 yesterday vs $32.66/day 7-day average (>2x)
+- Anomaly: ghec spent $485.71 yesterday vs $39/day 7-day average (>2x)
+- Copilot seats grew by 288 since last run (467 -> 755) (~$5472/mo run-rate)
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261125-2485852
 - Unknown org detected (matches no known pattern): PPCC-Workshop
