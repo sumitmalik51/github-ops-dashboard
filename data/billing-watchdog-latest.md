@@ -1,12 +1,12 @@
-## Billing watchdog — 2026-12-04
+## Billing watchdog — 2026-12-05
 
-**MTD net: $3077.33** (gross $5192.96) — yesterday: $1368.14 — GHEC seats: 428 — Copilot seats: 1113
+**MTD net: $4823.22** (gross $7107.73) — yesterday: $1747.04 — GHEC seats: 390 — Copilot seats: 1344
 
 ```
-ghec: $1650.87
-copilot: $1423.77
-code_quality: $2.58
-codespaces: $0.11
+ghec: $2581.65
+copilot: $2237.71
+code_quality: $3.55
+codespaces: $0.31
 actions: $0
 sandbox: $0
 ```
@@ -15,8 +15,8 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$3077.33** |
-| → Our Azure sub (enterprise default) | $3077.33 |
+| **Total GitHub enterprise** | **$4823.22** |
+| → Our Azure sub (enterprise default) | $4823.22 |
 | → Cost centers (prepaid credit pools) | $0.00 |
 
 #### Credit-pool burn-down
@@ -32,21 +32,20 @@ sandbox: $0
 
 | Org | Minutes | Gross |
 |---|---|---|
-| CL-Labs-04 | 3757 | $22.54 |
-| Cloudlabs-Enterprises | 48 | $0.29 |
-| Cloudlabs-GH-Copilot | 46 | $0.28 |
+| CL-Labs-04 | 3912 | $23.47 |
+| Cloudlabs-GH-Copilot | 61 | $0.37 |
+| Cloudlabs-Enterprises | 49 | $0.29 |
 | ghas-bootcamp-20261202-2498099 | 4 | $0.02 |
 | CL-odl-user-2459088 | 0 | $0 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1575** — active licenses: **428** — inactive/suspended (est.): **1147**
+SCIM-provisioned identities: **1607** — active licenses: **390** — inactive/suspended (est.): **1217**
 
 ### 🚨 Alerts
-- Anomaly: copilot spent $636.81 yesterday vs $92.02/day 7-day average (>2x)
-- Anomaly: ghec spent $730.26 yesterday vs $108.39/day 7-day average (>2x)
-- GHEC license consumption grew by 213 since last run (215 -> 428) — a large lab may have onboarded (~$4473/mo run-rate)
-- Copilot seats grew by 358 since last run (755 -> 1113) (~$6802/mo run-rate)
+- Anomaly: copilot spent $815.16 yesterday vs $183/day 7-day average (>2x)
+- Anomaly: ghec spent $930.77 yesterday vs $212.71/day 7-day average (>2x)
+- Copilot seats grew by 231 since last run (1113 -> 1344) (~$4389/mo run-rate)
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261125-2485852
 - Unknown org detected (matches no known pattern): PPCC-Workshop
