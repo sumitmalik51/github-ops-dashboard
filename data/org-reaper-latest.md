@@ -1,4 +1,4 @@
-## Org reaper — 2026-12-06 (dry_run=false)
+## Org reaper — 2026-12-08 (dry_run=false)
 | Org | Basis date | Deadline | Action |
 |---|---|---|---|
 | ghas-bootcamp-20261202-2498099 | 2026-12-02 (event-date) | 2026-12-09 | kept |
