@@ -1,12 +1,12 @@
-## Billing watchdog — 2026-12-10
+## Billing watchdog — 2026-12-11
 
-**MTD net: $14279.05** (gross $24496.13) — yesterday: $2129.81 — GHEC seats: 241 — Copilot seats: 1685
+**MTD net: $16851.37** (gross $30592.43) — yesterday: $2570.48 — GHEC seats: 247 — Copilot seats: 1987
 
 ```
-ghec: $7631.13
-copilot: $6638.97
-code_quality: $8.39
-codespaces: $0.56
+ghec: $8997.48
+copilot: $7843.94
+code_quality: $9.35
+codespaces: $0.59
 actions: $0
 sandbox: $0
 ```
@@ -15,8 +15,8 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$14279.05** |
-| → Our Azure sub (enterprise default) | $14279.05 |
+| **Total GitHub enterprise** | **$16851.37** |
+| → Our Azure sub (enterprise default) | $16851.37 |
 | → Cost centers (prepaid credit pools) | $0.00 |
 
 #### Credit-pool burn-down
@@ -32,17 +32,19 @@ sandbox: $0
 
 | Org | Minutes | Gross |
 |---|---|---|
-| CL-Labs-04 | 6722.1 | $40.33 |
-| Cloudlabs-Enterprises | 226 | $1.36 |
-| Cloudlabs-GH-Copilot | 126 | $0.76 |
+| CL-Labs-04 | 7418.1 | $44.51 |
+| Cloudlabs-Enterprises | 289 | $1.73 |
+| Cloudlabs-GH-Copilot | 140 | $0.84 |
 | ghas-bootcamp-20261202-2498099 | 4 | $0.02 |
 | CL-odl-user-2459088 | 0 | $0 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1249** — active licenses: **241** — inactive/suspended (est.): **1008**
+SCIM-provisioned identities: **1359** — active licenses: **247** — inactive/suspended (est.): **1112**
 
 ### 🚨 Alerts
+- Yesterday (2026-12-10) net spend $2570.48 exceeds DAILY_LIMIT $2500
+- Copilot seats grew by 302 since last run (1685 -> 1987) (~$5738/mo run-rate)
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261125-2485852
 - Unknown org detected (matches no known pattern): PPCC-Workshop
