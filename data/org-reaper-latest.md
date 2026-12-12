@@ -1,4 +1,4 @@
-## Org reaper — 2026-12-11 (dry_run=false)
+## Org reaper — 2026-12-12 (dry_run=false)
 | Org | Basis date | Deadline | Action |
 |---|---|---|---|
 

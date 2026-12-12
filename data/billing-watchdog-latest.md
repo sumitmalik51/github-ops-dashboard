@@ -1,12 +1,12 @@
-## Billing watchdog — 2026-12-11
+## Billing watchdog — 2026-12-12
 
-**MTD net: $16851.37** (gross $30592.43) — yesterday: $2570.48 — GHEC seats: 247 — Copilot seats: 1987
+**MTD net: $19504.43** (gross $34563.89) — yesterday: $2653.06 — GHEC seats: 298 — Copilot seats: 2053
 
 ```
-ghec: $8997.48
-copilot: $7843.94
-code_quality: $9.35
-codespaces: $0.59
+ghec: $10407.19
+copilot: $9086.29
+code_quality: $10.32
+codespaces: $0.63
 actions: $0
 sandbox: $0
 ```
@@ -15,9 +15,9 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$16851.37** |
-| → Our Azure sub (enterprise default) | $16851.37 |
-| → Cost centers (prepaid credit pools) | $0.00 |
+| **Total GitHub enterprise** | **$19507.01** |
+| → Our Azure sub (enterprise default) | $19504.43 |
+| → Cost centers (prepaid credit pools) | $2.58 |
 
 #### Credit-pool burn-down
 
@@ -27,24 +27,24 @@ sandbox: $0
 | PPCC2500 | $0 | $0.00 | 0% | $0 | — |
 | PPCC3000 | $0 | $0.00 | 0% | $0 | — |
 | PPCC7500 | $0 | $0.00 | 0% | $0 | — |
+| SEOUL | $0 | $2.58 | 0% | $0 | — |
 
 ### ⚙️ Actions consumption by org (MTD)
 
 | Org | Minutes | Gross |
 |---|---|---|
-| CL-Labs-04 | 7418.1 | $44.51 |
-| Cloudlabs-Enterprises | 289 | $1.73 |
-| Cloudlabs-GH-Copilot | 140 | $0.84 |
+| CL-Labs-04 | 7481.1 | $44.89 |
+| Cloudlabs-Enterprises | 346 | $2.08 |
+| Cloudlabs-GH-Copilot | 159 | $0.95 |
 | ghas-bootcamp-20261202-2498099 | 4 | $0.02 |
 | CL-odl-user-2459088 | 0 | $0 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1359** — active licenses: **247** — inactive/suspended (est.): **1112**
+SCIM-provisioned identities: **1326** — active licenses: **298** — inactive/suspended (est.): **1028**
 
 ### 🚨 Alerts
-- Yesterday (2026-12-10) net spend $2570.48 exceeds DAILY_LIMIT $2500
-- Copilot seats grew by 302 since last run (1685 -> 1987) (~$5738/mo run-rate)
+- Yesterday (2026-12-11) net spend $2653.06 exceeds DAILY_LIMIT $2500
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261125-2485852
 - Unknown org detected (matches no known pattern): PPCC-Workshop

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T05:01:15Z",
-  "count": 1990,
+  "generated": "2026-12-12T05:01:01Z",
+  "count": 2056,
   "users": [
     {
       "login": "odl-user-2451713_clabs",
@@ -67,7 +67,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-11T04:44:59Z",
+      "cop_last": "2026-12-12T04:34:58Z",
       "cop_created": "2026-11-03T13:32:14Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -287,7 +287,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
+      "cop_last": "2026-12-11T10:57:36Z",
       "cop_created": "2026-12-03T14:28:43Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1447,7 +1447,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-03T20:11:30Z",
+      "cop_last": "2026-12-11T22:18:12Z",
       "cop_created": "2026-12-01T12:14:57Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1457,7 +1457,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-03T18:59:08Z",
+      "cop_last": "2026-12-11T21:26:24Z",
       "cop_created": "2026-12-01T12:14:57Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1487,7 +1487,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-03T19:28:50Z",
+      "cop_last": "2026-12-11T07:21:17Z",
       "cop_created": "2026-12-01T12:14:57Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1497,7 +1497,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-03T20:13:51Z",
+      "cop_last": "2026-12-11T06:40:56Z",
       "cop_created": "2026-12-01T12:14:57Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1507,7 +1507,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-10T16:45:24Z",
+      "cop_last": "2026-12-11T17:01:59Z",
       "cop_created": "2026-12-01T12:14:57Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1517,7 +1517,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
+      "cop_last": "2026-12-11T07:52:21Z",
       "cop_created": "2026-12-01T12:14:57Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1527,7 +1527,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
+      "cop_last": "2026-12-11T06:58:39Z",
       "cop_created": "2026-12-01T12:14:57Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1637,7 +1637,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
+      "cop_last": "2026-12-11T09:31:06Z",
       "cop_created": "2026-12-01T12:16:44Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1787,7 +1787,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-06T20:34:15Z",
+      "cop_last": "2026-12-11T13:42:17Z",
       "cop_created": "2026-12-01T12:17:21Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1797,7 +1797,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-07T10:54:28Z",
+      "cop_last": "2026-12-11T20:43:53Z",
       "cop_created": "2026-12-01T12:16:44Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1807,7 +1807,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
+      "cop_last": "2026-12-11T20:00:02Z",
       "cop_created": "2026-12-01T12:16:44Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -1817,7 +1817,7 @@
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
+      "cop_last": "2026-12-11T21:24:04Z",
       "cop_created": "2026-12-01T12:17:56Z",
       "cop_cancel": null,
       "monthly_cost": 40
@@ -2213,26 +2213,6 @@
       "monthly_cost": 40
     },
     {
-      "login": "odl-user-2503791_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-04T19:08:54Z",
-      "cop_created": "2026-12-04T17:04:48Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
-      "login": "odl-user-2503793_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-04T17:06:02Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
       "login": "odl-user-2503805_clabs",
       "ghec": true,
       "copilot": true,
@@ -2263,32 +2243,12 @@
       "monthly_cost": 40
     },
     {
-      "login": "odl-user-2505494_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-07T09:22:44Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
       "login": "odl-user-2505928_clabs",
       "ghec": true,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-07T13:00:26Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
-      "login": "odl-user-2505958_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-07T14:19:57Z",
-      "cop_created": "2026-12-07T14:01:08Z",
       "cop_cancel": null,
       "monthly_cost": 40
     },
@@ -2313,66 +2273,6 @@
       "monthly_cost": 40
     },
     {
-      "login": "odl-user-2511164_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T05:07:28Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
-      "login": "odl-user-2511758_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T09:15:25Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
-      "login": "odl-user-2511777_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T09:51:28Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
-      "login": "odl-user-2511809_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T10:20:10Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
-      "login": "odl-user-2511944_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T10:50:44Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
-      "login": "odl-user-2511996_clabs",
-      "ghec": true,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T11:11:04Z",
-      "cop_cancel": null,
-      "monthly_cost": 40
-    },
-    {
       "login": "odl-user-2512089_clabs",
       "ghec": true,
       "copilot": true,
@@ -2383,42 +2283,52 @@
       "monthly_cost": 40
     },
     {
-      "login": "odl-user-2512141_clabs",
+      "login": "odl-user-2513554_clabs",
       "ghec": true,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
-      "cop_created": "2026-12-10T12:23:36Z",
+      "cop_created": "2026-12-11T09:09:30Z",
       "cop_cancel": null,
       "monthly_cost": 40
     },
     {
-      "login": "odl-user-2512167_clabs",
+      "login": "odl-user-2513556_clabs",
       "ghec": true,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
-      "cop_created": "2026-12-10T12:29:36Z",
+      "cop_created": "2026-12-11T09:10:47Z",
       "cop_cancel": null,
       "monthly_cost": 40
     },
     {
-      "login": "odl-user-2512292_clabs",
+      "login": "odl-user-2513733_clabs",
       "ghec": true,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
-      "cop_created": "2026-12-10T13:27:58Z",
+      "cop_created": "2026-12-11T12:34:02Z",
       "cop_cancel": null,
       "monthly_cost": 40
     },
     {
-      "login": "odl-user-2512916_clabs",
+      "login": "odl-user-2513798_clabs",
       "ghec": true,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T19:53:35Z",
+      "cop_last": "2026-12-11T17:13:39Z",
+      "cop_created": "2026-12-11T13:22:30Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "odl-user-2513911_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-11T19:19:55Z",
+      "cop_created": "2026-12-11T15:53:19Z",
       "cop_cancel": null,
       "monthly_cost": 40
     },
@@ -2439,6 +2349,606 @@
       "ghas": false,
       "cop_last": "2026-12-10T01:13:54Z",
       "cop_created": "2026-12-08T15:37:48Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u01_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:17:38Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u02_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:20:24Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u03_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:23:04Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u04_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:25:24Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u05_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:26:06Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u06_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:26:06Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u07_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:26:06Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u08_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:26:06Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u09_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:26:06Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u10_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:27:17Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u11_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:28:30Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u12_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:27:17Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u13_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:27:17Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u14_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:27:48Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u15_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:27:17Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u16_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:29:04Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u17_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:29:42Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u18_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:29:42Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u19_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:29:42Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u20_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:29:42Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u21_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:30:17Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u22_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:30:56Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u23_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:30:56Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u24_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:31:27Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u25_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:31:27Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u26_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:31:27Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u27_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:32:08Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u28_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:32:40Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u29_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:33:19Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u30_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:33:19Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u31_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:33:19Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u32_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:33:19Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u33_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:33:52Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u34_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:34:31Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u35_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:35:01Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u36_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:34:31Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u37_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:35:01Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u38_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:35:01Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u39_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:35:42Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u40_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:36:13Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u41_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:36:54Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u42_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:36:54Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u43_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:36:54Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u44_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:36:54Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u45_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:37:25Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u46_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:38:06Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u47_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:38:40Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u48_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:38:40Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u49_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:38:40Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u50_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:38:40Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u51_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:39:16Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u52_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:39:52Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u53_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:40:28Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u54_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:40:27Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u55_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:40:28Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u56_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:40:27Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u57_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:41:03Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u58_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:41:39Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u59_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:42:12Z",
+      "cop_cancel": null,
+      "monthly_cost": 40
+    },
+    {
+      "login": "seoul-u60_clabs",
+      "ghec": true,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-11T08:42:12Z",
       "cop_cancel": null,
       "monthly_cost": 40
     },
@@ -2479,6 +2989,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T21:54:38Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "005fb0f5ea4a44299f6e11384165c3_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:25:45Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -2683,16 +3203,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "03705e8d742836638a64d7f754354e_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:02:40Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "03b42457cf23faf0f63606652c7c6f_clabs",
       "ghec": false,
       "copilot": true,
@@ -2813,6 +3323,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "050e7df29c5242d50ebb1d10fda3fe_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-07T14:19:57Z",
+      "cop_created": "2026-12-07T14:01:08Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "05267fcf863b5e73c8449c406b106c_clabs",
       "ghec": false,
       "copilot": true,
@@ -2923,16 +3443,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "063a2602599b17fc55f4d1a5a3567f_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:12:57Z",
-      "cop_created": "2026-12-10T08:08:54Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "065708f19a7eb31b9366b46f16fb0b_clabs",
       "ghec": false,
       "copilot": true,
@@ -2983,6 +3493,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "06d64703d5e85afcacd56361c4e459_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:03:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "06ea2aa751a0915c3124becf0a27a5_clabs",
       "ghec": false,
       "copilot": true,
@@ -3009,6 +3529,16 @@
       "ghas": false,
       "cop_last": "2026-12-10T16:07:58Z",
       "cop_created": "2026-12-10T10:59:56Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "0735f809aec5f38b93794f81a6d7b1_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:25:45Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -3059,16 +3589,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T08:25:10Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "07bc8a1d93d9d79cb1633a4d0bdbce_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T13:45:47Z",
-      "cop_created": "2026-12-10T08:12:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -3303,6 +3823,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "0a4138468640f1b13b988db6c393be_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T08:12:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "0a4cecee1aabc29de17900c65d9174_clabs",
       "ghec": false,
       "copilot": true,
@@ -3389,6 +3919,26 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-09T12:49:26Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "0b5e0098b055f0ca59dd39ef3eb1e7_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:20:48Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "0b64f637460af9a516336cc30d81f0_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:23:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -3503,12 +4053,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "0d10b910cc9f30e1ec61d516a4bcbb_clabs",
+      "login": "0cecdac6af40352e3b90f4ee8f6cc7_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-10T10:46:35Z",
-      "cop_created": "2026-12-10T08:12:46Z",
+      "cop_last": "2026-12-09T20:52:05Z",
+      "cop_created": "2026-12-09T12:59:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -3643,16 +4193,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "0e8bd6ad56b6c1e75c8e575d6821c3_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:01:30Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "0ea3dfad5a8fb4c6e4ab6dad88eb68_clabs",
       "ghec": false,
       "copilot": true,
@@ -3709,16 +4249,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T16:04:16Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "0f31099dcc87d9378b29d82a8621a4_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T21:33:19Z",
-      "cop_created": "2026-12-09T12:55:09Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -3893,16 +4423,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "11340e1c5381477fad0ba71fe8bcdf_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:22:59Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "11437235f10df7a2ebe03db1a7c1f7_clabs",
       "ghec": false,
       "copilot": true,
@@ -3979,6 +4499,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T16:34:34Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "12610bcb51fa8647260061d1992d8e_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T18:31:54Z",
+      "cop_created": "2026-12-09T12:56:50Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -4133,6 +4663,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "14c1eec3fccdf09a45c43d1e6ab0fd_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:17:49Z",
+      "cop_created": "2026-12-10T08:08:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "14f7dd0d993d90d9850391f40fab20_clabs",
       "ghec": false,
       "copilot": true,
@@ -4253,6 +4793,26 @@
       "monthly_cost": 19
     },
     {
+      "login": "1718eea2239ae98040a9ae90d3b4aa_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T10:50:44Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "172bdfa31f6e00c12d76738791469b_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T20:47:06Z",
+      "cop_created": "2026-12-09T12:59:58Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "179b736043608e3ae02e9ee131c68c_clabs",
       "ghec": false,
       "copilot": true,
@@ -4283,6 +4843,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "17db3dd6d8506675f50348da6fe97b_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:23:30Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "1804ff664f8755f809cc3bc958ab67_clabs",
       "ghec": false,
       "copilot": true,
@@ -4309,16 +4879,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T16:06:47Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "188cf426265ea2df25302861fd0995_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:08:43Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -4473,6 +5033,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "1b582440ac501f097cfe56699019c0_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:21:44Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "1b68b900f037f0bb5f9a5bd404010c_clabs",
       "ghec": false,
       "copilot": true,
@@ -4553,6 +5123,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "1bd52bbf87cc489d7013506b9f88dc_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:01:26Z",
+      "cop_created": "2026-12-10T08:06:23Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "1c1b8fa06a6b93b51702b0a20022cf_clabs",
       "ghec": false,
       "copilot": true,
@@ -4603,12 +5183,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "1cde2a7fab30c256272c48b0afc362_clabs",
+      "login": "1cf4b5a6aa3c6c4b48264454a30c09_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T12:59:58Z",
+      "cop_last": "2026-12-10T13:36:07Z",
+      "cop_created": "2026-12-10T08:14:44Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -4639,6 +5219,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T16:19:43Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "1d5f7625b1cd523a24feaafa109452_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:09:21Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -4689,6 +5279,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-09T12:53:26Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "1e56c5cacd52aef5f64811faff0533_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T18:32:38Z",
+      "cop_created": "2026-12-09T12:59:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -4789,16 +5389,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T10:33:13Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "200f2b0787dbea11aca19e2ee00a35_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T11:02:27Z",
-      "cop_created": "2026-12-10T08:08:54Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -5103,16 +5693,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "23b163f54afbe05fdc04d51d0ff97d_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:17:49Z",
-      "cop_created": "2026-12-10T08:08:54Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "240d7f619abd571b275f0ef7acecb2_clabs",
       "ghec": false,
       "copilot": true,
@@ -5263,16 +5843,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "25577f0a64844be6faaf81cf498a79_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:08:43Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "2564dd80f30f25cce5f7af785b7fbd_clabs",
       "ghec": false,
       "copilot": true,
@@ -5299,6 +5869,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T16:35:48Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "259ef779120f459217dd53cacc9e49_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T17:21:29Z",
+      "cop_created": "2026-12-09T13:01:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -5403,6 +5983,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "28219480a13bf51e208dbca50ae993_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:52:42Z",
+      "cop_created": "2026-12-10T08:12:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "2835aaedb98545f0a5f437c15d77b7_clabs",
       "ghec": false,
       "copilot": true,
@@ -5489,16 +6079,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T14:40:11Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "28e995c88a3c463ce72a6867575834_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T08:12:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -5613,6 +6193,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "2aa930441ac054e84f07fa14172db3_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:00:56Z",
+      "cop_created": "2026-12-10T08:14:44Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "2af4692b8f57dd15d669d48f9df449_clabs",
       "ghec": false,
       "copilot": true,
@@ -5713,16 +6303,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "2c9f3939a97b47938ffde81d8f7f5b_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T12:58:31Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "2cc8e663c054a59b2b79fe52c5b13c_clabs",
       "ghec": false,
       "copilot": true,
@@ -5783,32 +6363,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "2e3e8951eb63906ae92084e3c8bf09_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:00:36Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "2e679bfb10a4b651dce6d718f57c4e_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-10T08:25:24Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "2e8dce106088a6453fa92df3ae906b_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:20:48Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -6083,22 +6643,22 @@
       "monthly_cost": 19
     },
     {
+      "login": "31e1ceb7a79e3dd83362d6809f26c8_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:32:23Z",
+      "cop_created": "2026-12-10T08:12:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "322d07fd9cddf87c452567d4a2c78c_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T01:20:00Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "3243bc7706eee22b751c54a14068c0_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:09:59Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -6253,6 +6813,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "350971a500de2ae8bdac24fac3ef34_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:49:34Z",
+      "cop_created": "2026-12-10T08:08:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "351887460ffd23607d26367eb9f4fa_clabs",
       "ghec": false,
       "copilot": true,
@@ -6263,12 +6833,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "351bc410e0a7d164e37e4d8516f232_clabs",
+      "login": "3524131d9f7c5f3fe1f8f102e84451_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-09T20:47:06Z",
-      "cop_created": "2026-12-09T12:59:58Z",
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:03:17Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -6363,16 +6933,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "36514fd7fa63370b206d03db80051d_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:00:56Z",
-      "cop_created": "2026-12-10T08:14:44Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "367643fff4f85a9e2ed33e9bdfa85c_clabs",
       "ghec": false,
       "copilot": true,
@@ -6399,6 +6959,16 @@
       "ghas": false,
       "cop_last": "2026-12-04T21:33:13Z",
       "cop_created": "2026-12-04T10:44:43Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "36b906da0ea108ff4df776cb11fba2_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:22:59Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -6663,6 +7233,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "39fdd6c66bcbd7afee8aebddb02141_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:07:12Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "3a01589104b197c63bba0cb611aafd_clabs",
       "ghec": false,
       "copilot": true,
@@ -6719,6 +7299,16 @@
       "ghas": false,
       "cop_last": "2026-12-08T17:44:21Z",
       "cop_created": "2026-12-08T15:05:40Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "3ad4a3067f81a410eb365530b286e9_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:22:59Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -6789,6 +7379,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-10T08:34:57Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "3bad6528bf7320669f3f007c9f354d_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:25:45Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -7073,16 +7673,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "3f64a40d61d17f09c7efeadee36f3e_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:03:17Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "3f72fdba86d68809624c145cb2dcba_clabs",
       "ghec": false,
       "copilot": true,
@@ -7129,6 +7719,26 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-10T11:29:07Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "402fcf2d521dcd1fc1c1b2786d8ff8_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:26:25Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "40367d77902c9e9b57e9866eba2c57_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T13:46:23Z",
+      "cop_created": "2026-12-10T08:12:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -7243,6 +7853,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "41f3d27469d05c47749afeaa1d64cb_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T12:55:46Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "421607712eeb1eaf97a96d74382dc2_clabs",
       "ghec": false,
       "copilot": true,
@@ -7273,16 +7893,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "4254389951ba859de9cb442147e19c_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:03:17Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "4255241383027d9eb85ecbce76ab0c_clabs",
       "ghec": false,
       "copilot": true,
@@ -7299,6 +7909,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T13:35:55Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "4298520445c14255e4cb272fcdbccd_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T09:15:25Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -7459,16 +8079,6 @@
       "ghas": false,
       "cop_last": "2026-12-01T11:32:07Z",
       "cop_created": "2026-12-01T07:14:05Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "45174354c334990129ce373a222b65_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:26:25Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -7753,16 +8363,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "492d6ef3435eb1e72f0712e3fa64f8_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:44:46Z",
-      "cop_created": "2026-12-10T08:14:44Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "49301dc47b80f0e9e8bc69bf04ab80_clabs",
       "ghec": false,
       "copilot": true,
@@ -7839,16 +8439,6 @@
       "ghas": false,
       "cop_last": "2026-12-02T22:14:32Z",
       "cop_created": "2026-12-02T18:11:43Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "4a07ec7f47b3fa6d1243e99a51480e_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T13:35:11Z",
-      "cop_created": "2026-12-10T08:12:46Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -7959,6 +8549,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T10:53:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "4bb81cd3be7a76c52bd29bd61fa616_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:03:17Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -8083,16 +8683,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "4d67a248568e99beaabfad034f50a8_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:32:23Z",
-      "cop_created": "2026-12-10T08:12:10Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "4d923beea141f3394b6b351dacfd93_clabs",
       "ghec": false,
       "copilot": true,
@@ -8139,6 +8729,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-10T11:29:46Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "4e682d5cccc4bde355531cc94e7595_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:22:08Z",
+      "cop_created": "2026-12-10T08:13:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -8283,6 +8883,36 @@
       "monthly_cost": 19
     },
     {
+      "login": "50f068fd593c3fb606d074fc4c6ffb_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T11:02:27Z",
+      "cop_created": "2026-12-10T08:08:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "5103740880f5de98854d100cfe0e84_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:20:48Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "5178d92bba9efa2209ff3a7199a587_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:02:08Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "51c298f56a2e35ea4101fcc93b2bf4_clabs",
       "ghec": false,
       "copilot": true,
@@ -8423,6 +9053,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "54027d33aebaab6cfa9a378e98fdbe_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T13:49:58Z",
+      "cop_created": "2026-12-10T08:08:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "540e13b844a8b05a5567a65aa4f649_clabs",
       "ghec": false,
       "copilot": true,
@@ -8479,6 +9119,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T00:53:34Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "5523c8346bdb1972f85d7790fb67ba_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:08:02Z",
+      "cop_created": "2026-12-10T08:13:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -8553,6 +9203,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "564c631bc3c991afb908ffa2775b99_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T11:38:17Z",
+      "cop_created": "2026-12-10T08:15:21Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "56565a7db0ad5337aabb65646f02c4_clabs",
       "ghec": false,
       "copilot": true,
@@ -8593,12 +9253,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "56ad7e1a60361222031e26b381a201_clabs",
+      "login": "56ceac471c586fc0e64ca1d8e7a0b3_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
-      "cop_created": "2026-12-09T13:03:54Z",
+      "cop_created": "2026-12-09T13:01:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -8619,6 +9279,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T00:56:23Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "57d0ea7915568369bc957f47c1992f_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T12:23:36Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -8669,6 +9339,16 @@
       "ghas": false,
       "cop_last": "2026-12-01T12:48:30Z",
       "cop_created": "2026-12-01T08:19:21Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "58ab6944e556bf1bd4cd4e6fbd382e_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T10:20:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -8803,6 +9483,26 @@
       "monthly_cost": 19
     },
     {
+      "login": "59fa0bab617d335c074253a9c09448_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T13:45:47Z",
+      "cop_created": "2026-12-10T08:12:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "5a08936b4a833872a2d2f140637eec_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:25:06Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "5a19e7b4ae8115c85eaddaa02ccb4f_clabs",
       "ghec": false,
       "copilot": true,
@@ -8893,6 +9593,26 @@
       "monthly_cost": 19
     },
     {
+      "login": "5ba2351633b38c2c9d389541910267_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:08:43Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "5be003a5b6a6ba857e0533cf6cfc8a_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:09:58Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "5bebe09755822c88626a7cdb82e662_clabs",
       "ghec": false,
       "copilot": true,
@@ -8919,16 +9639,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T16:47:58Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "5c0a395b0c36d3e758a60f2e725e8b_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:22:08Z",
-      "cop_created": "2026-12-10T08:13:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -9159,6 +9869,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T16:35:48Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "5f24d1c47563b3cbdebe704e2c8509_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T12:59:58Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -9403,6 +10123,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "62e2745287735cc7f55966e158e970_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:00:36Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "633f2b99c8b0593a236559e2431ac9_clabs",
       "ghec": false,
       "copilot": true,
@@ -9473,6 +10203,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "63819bd6d16197a442ab9cd29e86eb_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:00:36Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "63e391d432d347722d37f4f00ab76c_clabs",
       "ghec": false,
       "copilot": true,
@@ -9499,6 +10239,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T00:52:56Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "64418baae602c39c0dca3d0c64abbb_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:00:36Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -9679,6 +10429,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T14:55:45Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "669e2f9b374f3b1f2a33f80428ad9a_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T08:04:54Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -9893,16 +10653,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "693425ebddadacd2f68034bbc84bd4_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:09:58Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "693430a7e7dc27a2340b9d7f748daa_clabs",
       "ghec": false,
       "copilot": true,
@@ -9939,6 +10689,16 @@
       "ghas": false,
       "cop_last": "2026-12-08T20:07:46Z",
       "cop_created": "2026-12-08T15:56:01Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "6963dd801e820cb41f34d88c2991d4_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:44:46Z",
+      "cop_created": "2026-12-10T08:14:44Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -10073,16 +10833,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "6b67534e1e4fadec717c3f22f0716b_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:08:05Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "6bb3a465158f80488492c0a2d0308d_clabs",
       "ghec": false,
       "copilot": true,
@@ -10123,16 +10873,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "6c4e9c23c046c8a13df9f9972c9891_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:50:28Z",
-      "cop_created": "2026-12-10T08:15:21Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "6c4eb75dde48a92e27a93b2fd02297_clabs",
       "ghec": false,
       "copilot": true,
@@ -10163,32 +10903,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "6ca52c3472f55340c4c1dc84a5ef84_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:25:45Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "6ccabcee9707d14592fc8a4160b54e_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T07:11:50Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "6ce8bba6c5dc66e61c65e5f18327c7_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:28:18Z",
-      "cop_created": "2026-12-10T08:13:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -10223,16 +10943,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "6d46d5dc3c8a0ff9470fcf3f3a1e48_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T13:49:58Z",
-      "cop_created": "2026-12-10T08:08:54Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "6d5fa3453d23333779862a1458c28c_clabs",
       "ghec": false,
       "copilot": true,
@@ -10263,16 +10973,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "6de8fb56be8cd6bf6927234929a8bd_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T20:46:36Z",
-      "cop_created": "2026-12-09T12:58:09Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "6df9cab01c6def33f3b66a92c5e80c_clabs",
       "ghec": false,
       "copilot": true,
@@ -10289,16 +10989,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T08:49:13Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "6e1ef2841478d64ebe32bf4bcc68de_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:12:46Z",
-      "cop_created": "2026-12-10T08:14:07Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -10343,6 +11033,26 @@
       "monthly_cost": 19
     },
     {
+      "login": "6ef4db788bf04df8ff3ff86b5b97c6_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:59:58Z",
+      "cop_created": "2026-12-10T08:14:44Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "6f8eaae46072d880ff3d8105b3fc68_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:20:11Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "6faa45321f1d29bc1a42fdf554c599_clabs",
       "ghec": false,
       "copilot": true,
@@ -10383,12 +11093,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "712898cba199e563b55ae1d1a83af3_clabs",
+      "login": "7098db3d66894510091dfbe622b1c6_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
-      "cop_created": "2026-12-09T13:22:22Z",
+      "cop_created": "2026-12-10T08:14:07Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -10479,16 +11189,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T11:40:51Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "723c37eb639a9e5ce5e7bf986c3ffa_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:25:06Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -10933,16 +11633,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "7670866353d6dcbbbfb31c5c18a035_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T20:32:29Z",
-      "cop_created": "2026-12-09T12:59:10Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "76cab334c6d584dc6e602156b5ccd6_clabs",
       "ghec": false,
       "copilot": true,
@@ -10989,16 +11679,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T11:29:25Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "7729364f4dc9a6fec525c209d369b2_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T11:38:17Z",
-      "cop_created": "2026-12-10T08:15:21Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11073,6 +11753,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "7885a0a15b24774015bcd2806946cb_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T09:51:28Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "789f33ec577d3ed422c03821a3d76f_clabs",
       "ghec": false,
       "copilot": true,
@@ -11119,6 +11809,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T11:40:51Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "791033347343cd26774fad837b294a_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:28:27Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11179,16 +11879,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T15:56:39Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "7a8a40e0beb7d9085604e138d1e7b3_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:28:27Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11313,32 +12003,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "7ca39cd7838829b5e43878b2fb69f6_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:25:45Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "7cc7217209a6efb8dac4e5a3357b66_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": "2026-12-10T10:11:15Z",
       "cop_created": "2026-12-10T08:24:46Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "7cfe4e0075fd9bb778696034b074d6_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:27:35Z",
-      "cop_created": "2026-12-10T08:12:46Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11369,6 +12039,26 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T22:14:11Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "7da2613df41f1b7d7365b3a6254395_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:52:08Z",
+      "cop_created": "2026-12-10T08:12:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "7da82bee05fdf6dfa3ada2579d86a6_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:27:05Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11593,6 +12283,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "80f9cf5bcd161ad6d78d6901fb08f1_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:02:08Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "8110366e54d09f456ec64ca404990a_clabs",
       "ghec": false,
       "copilot": true,
@@ -11629,16 +12329,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-10T16:28:01Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "815f4ae8e103d6e22ab061caa17ed0_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:02:08Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11863,6 +12553,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "84f42b5e8c7d8607c20fcc1c483ab7_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:08:43Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "8510ef5f0419de401d01519cc46d2a_clabs",
       "ghec": false,
       "copilot": true,
@@ -11889,16 +12589,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T11:50:30Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "85b54cf947fdc20156ea6758abbbe7_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:07:12Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11933,32 +12623,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "864ec4246e9e00f603f72a322de7d8_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:25:45Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "86714e1c568f08971fea8bfa12e3ec_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T01:19:27Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "868303a61a7805b6f8bb58726e7143_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:52:08Z",
-      "cop_created": "2026-12-10T08:12:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -11989,6 +12659,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T23:12:29Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "872fce04a713438ae583b8aa97e4d1_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:28:18Z",
+      "cop_created": "2026-12-10T08:13:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -12093,16 +12773,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "899a94303d071218b3d07ebe5fc099_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:49:34Z",
-      "cop_created": "2026-12-10T08:08:54Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "89bff41be49db9f5151968d0ccef55_clabs",
       "ghec": false,
       "copilot": true,
@@ -12193,16 +12863,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "8b125d0b47df41ff56880f463ea140_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:26:25Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "8b2212ec10b8dece102bb5c2a00e4f_clabs",
       "ghec": false,
       "copilot": true,
@@ -12249,16 +12909,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T12:19:02Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "8be041aa1769f9729a24b4bbecba81_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:27:49Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -12353,16 +13003,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "8d48287c8f618ba6164ecbc06472ef_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T08:05:45Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "8d5e72d3ff41565bdca06d2c2bc212_clabs",
       "ghec": false,
       "copilot": true,
@@ -12399,16 +13039,6 @@
       "ghas": false,
       "cop_last": "2026-12-01T13:13:09Z",
       "cop_created": "2026-12-01T08:13:23Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "8e0037b6ed44894383f854ecf56cf4_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:08:02Z",
-      "cop_created": "2026-12-10T08:13:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -12509,6 +13139,16 @@
       "ghas": false,
       "cop_last": "2026-12-03T23:07:37Z",
       "cop_created": "2026-12-03T14:54:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "8f40c1a09ceaa743fad304f8f020f5_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:25:45Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -12713,16 +13353,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "92fd0204d23a9647bd024ccd23dc91_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T08:03:29Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "9333fc6200b88475662e8c862eef34_clabs",
       "ghec": false,
       "copilot": true,
@@ -12763,6 +13393,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "938f6bd3e984efcc1ae49146f84f79_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:26:25Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "939485a4159493a9e4dd3ef99a43db_clabs",
       "ghec": false,
       "copilot": true,
@@ -12779,16 +13419,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T22:11:18Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "9466615a2bf23f2ea3efb4e01f8edc_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:25:45Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -12849,6 +13479,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T12:16:23Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "954d77a37c16c1a599edd10f071dcf_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T18:55:51Z",
+      "cop_created": "2026-12-09T12:53:26Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -12919,6 +13559,16 @@
       "ghas": false,
       "cop_last": "2026-12-02T20:43:29Z",
       "cop_created": "2026-12-02T16:00:50Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "96cce29200bc9e785d5824761c204d_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:26:25Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -13043,32 +13693,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "988ab3dee0b86debf5fae30f699ad1_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T18:31:54Z",
-      "cop_created": "2026-12-09T12:56:50Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "989ca440754b9ed8487aa414870558_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T16:13:02Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "98a65fe9b680a4720dc765389dff77_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T18:32:38Z",
-      "cop_created": "2026-12-09T12:59:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -13383,16 +14013,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "9c090e95099458eaab5d96d047c3c4_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:03:17Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "9c36f5528845adf228c1e865178a28_clabs",
       "ghec": false,
       "copilot": true,
@@ -13419,6 +14039,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T16:48:41Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "9cf252186140e031bb9e2f77815450_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:01:32Z",
+      "cop_created": "2026-12-10T08:12:46Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -13479,16 +14109,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T01:51:45Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "9de405d445c656c9ac6565135165e7_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T20:24:24Z",
-      "cop_created": "2026-12-09T12:54:18Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -13603,6 +14223,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "9f6bdd38f568b137eeada39ef444ef_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T12:29:36Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "9f7052908ae37e9707164bc864d9e8_clabs",
       "ghec": false,
       "copilot": true,
@@ -13643,12 +14273,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "9fdbed1f5274766e5e41cbf64aaace_clabs",
+      "login": "9fd240173b0a18a4e23604d18bc7a0_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-10T13:36:07Z",
-      "cop_created": "2026-12-10T08:14:44Z",
+      "cop_last": "2026-12-09T21:33:19Z",
+      "cop_created": "2026-12-09T12:55:09Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -13693,12 +14323,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "a02d64f56ece2ffca31a57dc10f9b0_clabs",
+      "login": "a07e01253fa99b5ff494422bc314e1_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-09T17:40:35Z",
-      "cop_created": "2026-12-09T12:59:58Z",
+      "cop_last": null,
+      "cop_created": "2026-12-10T11:11:04Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -13933,16 +14563,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "a493ae5e0ceead60e8c98b3f2a2ea4_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:21:44Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "a4e4600dd74900ec4eb148d9f15c7d_clabs",
       "ghec": false,
       "copilot": true,
@@ -13999,16 +14619,6 @@
       "ghas": false,
       "cop_last": "2026-12-01T16:56:28Z",
       "cop_created": "2026-12-01T13:24:16Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "a5f9fc07cf9448cf58cb65a029cc11_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:23:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -14073,16 +14683,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "a6daeba118ff2585f6ff6770dfb127_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:01:32Z",
-      "cop_created": "2026-12-10T08:12:46Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "a70d9c224b98993ec5f9289bab09dc_clabs",
       "ghec": false,
       "copilot": true,
@@ -14119,6 +14719,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-10T16:29:45Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "a795793a989db4cea394e0ed952d00_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T11:44:06Z",
+      "cop_created": "2026-12-10T08:10:13Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -14243,6 +14853,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "a993ad2d1c70a1d509e28b790d1e74_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:27:49Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "a9d134287cdb2276e5bffc034e43f5_clabs",
       "ghec": false,
       "copilot": true,
@@ -14263,6 +14883,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "aa3bcebfee2bda7dafb090eeba1655_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:12:57Z",
+      "cop_created": "2026-12-10T08:08:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "aa51a923cf3d7cb49721f3f287f07c_clabs",
       "ghec": false,
       "copilot": true,
@@ -14279,16 +14909,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T21:52:44Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "aa8978ef584c6cc06f77c0e8130b38_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:22:59Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -14403,6 +15023,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "ac502d4c3cb26ba5bc86e5a5d7b350_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:26:25Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "ac5d5322355f2a3e0f27abad450754_clabs",
       "ghec": false,
       "copilot": true,
@@ -14493,6 +15123,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "acec35ceb381c7cf06d968d9cd8ece_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T08:03:29Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "ad00fdbbe4d788051c951a9197ca25_clabs",
       "ghec": false,
       "copilot": true,
@@ -14529,6 +15169,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-10T10:58:18Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "adca69cae9cb1e691f0d9075cb9367_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:23:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -14613,12 +15263,32 @@
       "monthly_cost": 19
     },
     {
+      "login": "aea0f0b73a05decff2201d9fa26b58_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:46:35Z",
+      "cop_created": "2026-12-10T08:12:46Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "aeb1b65433e309df7492dc93abdab2_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T12:02:28Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "aec3ab9bfa79b1cf67988dbfdec883_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T05:07:28Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -14699,6 +15369,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T15:43:13Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "b03facd07f78e54663c9fa3d473103_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:03:17Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -14913,6 +15593,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "b3989dc9daf4cd5fb9f47b56c97061_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T08:05:45Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "b3b20ad3b102bc79138bb5f5f4f99e_clabs",
       "ghec": false,
       "copilot": true,
@@ -15043,6 +15733,26 @@
       "monthly_cost": 19
     },
     {
+      "login": "b5716bd767c99a29d46b8a0872cddc_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:02:40Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "b57df4ba81396eebd0e0bc66b16ce4_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T12:59:10Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "b621542322ec85311d8ef588bd4fcd_clabs",
       "ghec": false,
       "copilot": true,
@@ -15103,12 +15813,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "b6faa49b23c0e62d03673c6298c5b7_clabs",
+      "login": "b73296717057ef5061ecb0854cea9c_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-10T10:59:58Z",
-      "cop_created": "2026-12-10T08:14:44Z",
+      "cop_last": "2026-12-09T20:46:36Z",
+      "cop_created": "2026-12-09T12:58:09Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -15213,6 +15923,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "b953e183b3446009be6890e6b00b6e_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:27:35Z",
+      "cop_created": "2026-12-10T08:12:46Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "b971dfc3a284ccb851743f08e45720_clabs",
       "ghec": false,
       "copilot": true,
@@ -15239,16 +15959,6 @@
       "ghas": false,
       "cop_last": "2026-12-08T14:17:07Z",
       "cop_created": "2026-12-08T07:23:45Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "b9cd2e5a24382ca15417cf3f3835ab_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:00:36Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -15289,26 +15999,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T23:58:11Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "bb74f4f01846fa7cd6e7f49fb8d492_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:01:30Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "bbc2827450246a112e0539abb852b5_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T20:50:07Z",
-      "cop_created": "2026-12-09T13:02:40Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -15369,16 +16059,6 @@
       "ghas": false,
       "cop_last": "2026-12-03T22:02:06Z",
       "cop_created": "2026-12-03T14:42:36Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "bc709e12ef4af776fa98cb1efb63da_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T18:55:51Z",
-      "cop_created": "2026-12-09T12:53:26Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -15463,12 +16143,22 @@
       "monthly_cost": 19
     },
     {
-      "login": "bdf5ade297b1b22c78e247495f9a87_clabs",
+      "login": "bdde331a43493d56f86303d2454048_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T08:08:54Z",
+      "cop_last": "2026-12-10T12:50:28Z",
+      "cop_created": "2026-12-10T08:15:21Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "bdfba08f11af98e0521463e5cef9e8_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T20:24:24Z",
+      "cop_created": "2026-12-09T12:54:18Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -15553,16 +16243,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "bf445b06df82ddc62009668fce1731_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T17:21:29Z",
-      "cop_created": "2026-12-09T13:01:30Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "bfa6c90b016944b507f8481da1879d_clabs",
       "ghec": false,
       "copilot": true,
@@ -15623,32 +16303,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "c0b68b1b1b3d5607846d1bd682b30b_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T08:14:07Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "c0cf7da5366998aa78f64db7aa2998_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": "2026-12-02T21:58:31Z",
       "cop_created": "2026-12-02T16:15:14Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "c12d9ad30acd358bb5959c9b5c228a_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:10:43Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -15713,16 +16373,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "c2015d1af9c93d5ff768f4203e95f3_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:20:11Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "c2279a06488eec6e0ed947db86d0d9_clabs",
       "ghec": false,
       "copilot": true,
@@ -15779,16 +16429,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T11:35:48Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "c32b29a8ed04680038a1e126c0a2ef_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:01:26Z",
-      "cop_created": "2026-12-10T08:06:23Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -15933,16 +16573,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "c55167f73cf481b0d610e89407d282_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-10T08:04:54Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "c55ba1bc52c546807f519194c6f4a7_clabs",
       "ghec": false,
       "copilot": true,
@@ -15979,6 +16609,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T16:04:57Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "c5972c66aaba5d530308bd8efa7666_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:08:05Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -16203,6 +16843,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "c883fcbeac4f7aea6cfb9bf1d8fa28_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:00:36Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "c8d73f84edf792fde76a36f67b84f1_clabs",
       "ghec": false,
       "copilot": true,
@@ -16229,16 +16879,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T14:38:24Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "c9e7df5c297075ebf2b8a6fb09026a_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:26:25Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -16343,16 +16983,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "cb853114dc0d0f16a3007f6251e9cc_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T13:46:23Z",
-      "cop_created": "2026-12-10T08:12:10Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "cb8e9d25e03358fabcac7b04a0a465_clabs",
       "ghec": false,
       "copilot": true,
@@ -16379,26 +17009,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T11:48:06Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "cc0b509e41f3d0d57b9cbcb3512d75_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:26:25Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "cc0ee15710692ea381a69faf1cca57_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:46:42Z",
-      "cop_created": "2026-12-10T08:15:21Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -16853,6 +17463,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "d32d87977b7f829b054fcebdf72387_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T13:27:58Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "d34943dbb5600680f687f9cc21bd9f_clabs",
       "ghec": false,
       "copilot": true,
@@ -16873,16 +17493,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "d355ed16f76b01bd94c1471bbe31fe_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:18:57Z",
-      "cop_created": "2026-12-10T08:14:07Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "d370ebe9731463164d6b3a74356845_clabs",
       "ghec": false,
       "copilot": true,
@@ -16899,6 +17509,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T01:00:46Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "d3c4183ee98638324331bba2396cb1_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:09:59Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -16933,12 +17553,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "d46b060f066a95426c3b3d9585a4f9_clabs",
+      "login": "d43fda9094ec65930af3b8215fe694_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
-      "cop_last": "2026-12-10T13:04:45Z",
-      "cop_created": "2026-12-10T08:10:50Z",
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:10:43Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -17083,12 +17703,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "d7b0cb038b31258e17cb29d615527b_clabs",
+      "login": "d76db2ac11637b62d6f822f4a8be29_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
-      "cop_created": "2026-12-09T13:27:05Z",
+      "cop_created": "2026-12-09T12:58:31Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -17143,22 +17763,22 @@
       "monthly_cost": 19
     },
     {
+      "login": "d84fdafc77fb9e89223a38a76d0865_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T17:40:35Z",
+      "cop_created": "2026-12-09T12:59:58Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "d85b6aec1226fa384f2fdd7092fef3_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": "2026-12-07T19:05:37Z",
       "cop_created": "2026-12-07T18:01:03Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "d862049caf0ca3226bc609909de96a_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:22:59Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -17249,6 +17869,16 @@
       "ghas": false,
       "cop_last": "2026-12-02T20:37:43Z",
       "cop_created": "2026-12-02T15:46:41Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "d956ad2bd542657eef064c60c6d4b2_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T08:08:54Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -17379,6 +18009,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T18:59:25Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "dadee39a17b6325032f4a5aa29e5ef_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:01:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -17533,36 +18173,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "de6ecdd5943e66f8b190692910d25e_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:02:08Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "de7ae91c83dd2e23a5d70aa4fccb49_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T12:59:10Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "de8afd87b6519a295a0201f45003d7_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:20:48Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "dea1a1c80e6bbaab561e75962c691d_clabs",
       "ghec": false,
       "copilot": true,
@@ -17613,12 +18223,22 @@
       "monthly_cost": 19
     },
     {
-      "login": "dfb296d52d67ef41a0e168e3a386c4_clabs",
+      "login": "dfc135b44579a1edf1a8cdf5463840_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T20:50:07Z",
+      "cop_created": "2026-12-09T13:02:40Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "dff1f237447f4160bbcd48dd6b1966_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
-      "cop_created": "2026-12-09T13:25:45Z",
+      "cop_created": "2026-12-07T09:22:44Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -17639,6 +18259,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T00:47:47Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "e0987f7f6b62954eb92e76027b890c_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:12:46Z",
+      "cop_created": "2026-12-10T08:14:07Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -17803,16 +18433,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "e2c2c649876f24b9922ff86ebf2ac2_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:23:30Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "e2cae88841f05e9af657396d8bd963_clabs",
       "ghec": false,
       "copilot": true,
@@ -17943,16 +18563,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "e4e10cb7b45bb9d6abb2f30413a908_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:09:21Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "e51c8227fc6ae2ddc864e87f3dae16_clabs",
       "ghec": false,
       "copilot": true,
@@ -18023,6 +18633,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "e5f8374e6e148d87b003159a837d22_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T13:35:11Z",
+      "cop_created": "2026-12-10T08:12:46Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "e5fb06fae9e42bd6279e2d1314f3e4_clabs",
       "ghec": false,
       "copilot": true,
@@ -18089,6 +18709,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T15:41:05Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "e6cd09ac60d2c01dc935166b68ca73_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:21:44Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -18233,6 +18863,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "e9198dd663f6ab09d3dd533a164b20_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:05:34Z",
+      "cop_created": "2026-12-10T08:04:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "e9c84e11260a467dc89ad2df0926dd_clabs",
       "ghec": false,
       "copilot": true,
@@ -18363,32 +19003,12 @@
       "monthly_cost": 19
     },
     {
-      "login": "eb3ec887eba14ca262f337f7ebf811_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:52:42Z",
-      "cop_created": "2026-12-10T08:12:10Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "eb43df4b068501603f925a97f05d46_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T11:11:26Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "eb5b645a0e423228c49ca14f5dedd5_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:23:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -18499,6 +19119,16 @@
       "ghas": false,
       "cop_last": "2026-12-01T19:49:15Z",
       "cop_created": "2026-12-01T16:18:28Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "edce4056bd9baa6988334c020bd882_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:25:45Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -18633,22 +19263,22 @@
       "monthly_cost": 19
     },
     {
+      "login": "ef91e24658b361eb876ba27433b3b9_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:16:59Z",
+      "cop_created": "2026-12-10T08:13:30Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "ef949e8910cbfcd9b0f822766b1fbb_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T16:32:03Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "ef9ab7e8a138af415790d4dce06f6a_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:21:44Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -18689,16 +19319,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T11:26:14Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "f0087ea519ae827efdbaf7bb86107a_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T11:44:06Z",
-      "cop_created": "2026-12-10T08:10:13Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -18779,16 +19399,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T22:25:06Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "f13dd3ea522a86417c10b1405f9b8d_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T12:55:46Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -18989,6 +19599,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-08T08:28:54Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "f3d584624669cab7f6402e01e72298_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-10T19:53:35Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -19303,6 +19923,26 @@
       "monthly_cost": 19
     },
     {
+      "login": "f75d63367b2e30cf988a0536def3aa_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T12:18:57Z",
+      "cop_created": "2026-12-10T08:14:07Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "f76d3fff0e5d0935d1e2a09ce3b9c1_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-04T17:06:02Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "f77cc80d0acdc0125c9103d53dd7f8_clabs",
       "ghec": false,
       "copilot": true,
@@ -19363,6 +20003,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "f80154132b50e1e3ae48066d135a7d_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-11T12:31:27Z",
+      "cop_created": "2026-12-11T10:07:58Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "f807a02e702bb44eaae3c6ce0a6c6b_clabs",
       "ghec": false,
       "copilot": true,
@@ -19413,16 +20063,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "f8772a6a4ed5c5c8f8e4a30c9e0ea5_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:00:36Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "f87c25b9efda25091e53c5ee8fa18b_clabs",
       "ghec": false,
       "copilot": true,
@@ -19443,6 +20083,16 @@
       "monthly_cost": 19
     },
     {
+      "login": "f8f7570d356c3a3abac72e2b0a73a3_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T13:04:45Z",
+      "cop_created": "2026-12-10T08:10:50Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "f9736aa1bf7cebdb6a2bb2c50983d6_clabs",
       "ghec": false,
       "copilot": true,
@@ -19459,6 +20109,16 @@
       "ghas": false,
       "cop_last": "2026-12-03T22:49:01Z",
       "cop_created": "2026-12-03T14:11:31Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "f98e01957ac8ed10a1cb34c7f9d857_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-04T19:08:54Z",
+      "cop_created": "2026-12-04T17:04:48Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -19499,16 +20159,6 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-01T22:41:34Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "fa3dbc4fdf3ab1b12eba1e4d061e8f_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T12:05:34Z",
-      "cop_created": "2026-12-10T08:04:54Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -19573,16 +20223,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "fa9dd3722300ce5e5def7cc2d2f1e0_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": null,
-      "cop_created": "2026-12-09T13:00:36Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "fac508918eeb322510cec38e8d31f6_clabs",
       "ghec": false,
       "copilot": true,
@@ -19613,12 +20253,32 @@
       "monthly_cost": 19
     },
     {
+      "login": "fb1be0bbf85658533440f1b1fa0c15_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:22:22Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
       "login": "fb419718c4b8f81aacd8e9fe58976a_clabs",
       "ghec": false,
       "copilot": true,
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-03T22:57:15Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "fb656ddf68812ac12be6b3ec17e133_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-10T10:46:42Z",
+      "cop_created": "2026-12-10T08:15:21Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -19639,16 +20299,6 @@
       "ghas": false,
       "cop_last": "2026-12-08T12:33:10Z",
       "cop_created": "2026-12-08T07:16:48Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
-      "login": "fc6d32fa73c7b02cd206df4c2c934a_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-10T10:16:59Z",
-      "cop_created": "2026-12-10T08:13:30Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -19743,16 +20393,6 @@
       "monthly_cost": 19
     },
     {
-      "login": "fdce75d686e52a19886e5ac29ab51a_clabs",
-      "ghec": false,
-      "copilot": true,
-      "ghas": false,
-      "cop_last": "2026-12-09T20:52:05Z",
-      "cop_created": "2026-12-09T12:59:10Z",
-      "cop_cancel": "2026-12-31",
-      "monthly_cost": 19
-    },
-    {
       "login": "fe23a7cf20e641ca7a7e5d7352cc14_clabs",
       "ghec": false,
       "copilot": true,
@@ -19789,6 +20429,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-04T11:46:15Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "fe63aa8412a86fc3d2f1058f98b82d_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": "2026-12-09T20:32:29Z",
+      "cop_created": "2026-12-09T12:59:10Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
@@ -19859,6 +20509,16 @@
       "ghas": false,
       "cop_last": null,
       "cop_created": "2026-12-02T00:49:34Z",
+      "cop_cancel": "2026-12-31",
+      "monthly_cost": 19
+    },
+    {
+      "login": "ff54ea2975b9d05f9e3bb30894116b_clabs",
+      "ghec": false,
+      "copilot": true,
+      "ghas": false,
+      "cop_last": null,
+      "cop_created": "2026-12-09T13:22:59Z",
       "cop_cancel": "2026-12-31",
       "monthly_cost": 19
     },
