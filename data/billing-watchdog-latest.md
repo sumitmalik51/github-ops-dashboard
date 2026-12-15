@@ -1,12 +1,12 @@
-## Billing watchdog — 2026-12-14
+## Billing watchdog — 2026-12-15
 
-**MTD net: $24651.62** (gross $39940.9) — yesterday: $2567.1 — GHEC seats: 296 — Copilot seats: 2056
+**MTD net: $27645.69** (gross $42943.21) — yesterday: $2631.41 — GHEC seats: 645 — Copilot seats: 2419
 
 ```
-ghec: $13141.26
-copilot: $11496.84
-code_quality: $12.26
-codespaces: $1.27
+ghec: $14745.39
+copilot: $12882
+code_quality: $13.23
+codespaces: $5.07
 actions: $0
 sandbox: $0
 ```
@@ -15,9 +15,9 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$24814.20** |
-| → Our Azure sub (enterprise default) | $24651.62 |
-| → Cost centers (prepaid credit pools) | $162.58 |
+| **Total GitHub enterprise** | **$27888.27** |
+| → Our Azure sub (enterprise default) | $27645.69 |
+| → Cost centers (prepaid credit pools) | $242.58 |
 
 #### Credit-pool burn-down
 
@@ -27,24 +27,26 @@ sandbox: $0
 | PPCC2500 | $0 | $0.00 | 0% | $0 | — |
 | PPCC3000 | $0 | $0.00 | 0% | $0 | — |
 | PPCC7500 | $0 | $0.00 | 0% | $0 | — |
-| SEOUL | $0 | $162.58 | 0% | $0 | — |
+| SEOUL | $0 | $242.58 | 0% | $0 | — |
 
 ### ⚙️ Actions consumption by org (MTD)
 
 | Org | Minutes | Gross |
 |---|---|---|
-| CL-Labs-04 | 7571.1 | $45.43 |
-| Cloudlabs-Enterprises | 437 | $2.62 |
-| Cloudlabs-GH-Copilot | 188 | $1.13 |
+| CL-Labs-04 | 7711.1 | $46.45 |
+| Cloudlabs-Enterprises | 442 | $2.65 |
+| Cloudlabs-GH-Copilot | 207 | $1.24 |
 | ghas-bootcamp-20261202-2498099 | 4 | $0.02 |
 | CL-odl-user-2459088 | 0 | $0 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1025** — active licenses: **296** — inactive/suspended (est.): **729**
+SCIM-provisioned identities: **1193** — active licenses: **645** — inactive/suspended (est.): **548**
 
 ### 🚨 Alerts
-- Yesterday (2026-12-13) net spend $2567.1 exceeds DAILY_LIMIT $2500
+- Yesterday (2026-12-14) net spend $2631.41 exceeds DAILY_LIMIT $2500
+- GHEC license consumption grew by 349 since last run (296 -> 645) — a large lab may have onboarded (~$7329/mo run-rate)
+- Copilot seats grew by 363 since last run (2056 -> 2419) (~$6897/mo run-rate)
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261125-2485852
 - Unknown org detected (matches no known pattern): PPCC-Workshop
