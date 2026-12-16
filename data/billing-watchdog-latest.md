@@ -1,12 +1,12 @@
-## Billing watchdog — 2026-12-15
+## Billing watchdog — 2026-12-16
 
-**MTD net: $27645.69** (gross $42943.21) — yesterday: $2631.41 — GHEC seats: 645 — Copilot seats: 2419
+**MTD net: $31540.21** (gross $50362.04) — yesterday: $3828.87 — GHEC seats: 1028 — Copilot seats: 3030
 
 ```
-ghec: $14745.39
-copilot: $12882
-code_quality: $13.23
-codespaces: $5.07
+ghec: $16786.45
+copilot: $14731.13
+code_quality: $14.19
+codespaces: $8.44
 actions: $0
 sandbox: $0
 ```
@@ -15,9 +15,9 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$27888.27** |
-| → Our Azure sub (enterprise default) | $27645.69 |
-| → Cost centers (prepaid credit pools) | $242.58 |
+| **Total GitHub enterprise** | **$31862.79** |
+| → Our Azure sub (enterprise default) | $31540.21 |
+| → Cost centers (prepaid credit pools) | $322.58 |
 
 #### Credit-pool burn-down
 
@@ -27,26 +27,26 @@ sandbox: $0
 | PPCC2500 | $0 | $0.00 | 0% | $0 | — |
 | PPCC3000 | $0 | $0.00 | 0% | $0 | — |
 | PPCC7500 | $0 | $0.00 | 0% | $0 | — |
-| SEOUL | $0 | $242.58 | 0% | $0 | — |
+| SEOUL | $0 | $322.58 | 0% | $0 | — |
 
 ### ⚙️ Actions consumption by org (MTD)
 
 | Org | Minutes | Gross |
 |---|---|---|
-| CL-Labs-04 | 7711.1 | $46.45 |
-| Cloudlabs-Enterprises | 442 | $2.65 |
-| Cloudlabs-GH-Copilot | 207 | $1.24 |
+| CL-Labs-04 | 9051.1 | $54.55 |
+| Cloudlabs-Enterprises | 447 | $2.68 |
+| Cloudlabs-GH-Copilot | 229 | $1.37 |
 | ghas-bootcamp-20261202-2498099 | 4 | $0.02 |
 | CL-odl-user-2459088 | 0 | $0 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1193** — active licenses: **645** — inactive/suspended (est.): **548**
+SCIM-provisioned identities: **1604** — active licenses: **1028** — inactive/suspended (est.): **576**
 
 ### 🚨 Alerts
-- Yesterday (2026-12-14) net spend $2631.41 exceeds DAILY_LIMIT $2500
-- GHEC license consumption grew by 349 since last run (296 -> 645) — a large lab may have onboarded (~$7329/mo run-rate)
-- Copilot seats grew by 363 since last run (2056 -> 2419) (~$6897/mo run-rate)
+- Yesterday (2026-12-15) net spend $3828.87 exceeds DAILY_LIMIT $2500
+- GHEC license consumption grew by 383 since last run (645 -> 1028) — a large lab may have onboarded (~$8043/mo run-rate)
+- Copilot seats grew by 611 since last run (2419 -> 3030) (~$11609/mo run-rate)
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261125-2485852
 - Unknown org detected (matches no known pattern): PPCC-Workshop
