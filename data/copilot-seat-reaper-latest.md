@@ -1,14 +1,14 @@
-## Copilot seat reaper — 2026-12-19 (dry_run=true)
+## Copilot seat reaper — 2026-12-20 (dry_run=true)
 
-Total seats: 3433 — idle ≥30d candidates: **1** (≈ $19/month) — unassigned this run: 0
+Total seats: 3435 — idle ≥30d candidates: **1** (≈ $19/month) — unassigned this run: 0
 
-**Activity (cutoff: 30d):** 🟢 active: **1602** · 🟡 used but idle: 1 · ⚪ never used (in grace): 1827 · 🔴 never used (past grace): 3 · ⏳ pending cancellation: 2695
+**Activity (cutoff: 30d):** 🟢 active: **1602** · 🟡 used but idle: 2 · ⚪ never used (in grace): 1828 · 🔴 never used (past grace): 3 · ⏳ pending cancellation: 2989
 
 ### Seats by org
 
 | Org | Seats | Active | Never used | Idle |
 |---|---|---|---|---|
-| CL-Labs-04 | 3433 | 1602 | 1830 | 1 |
+| CL-Labs-04 | 3435 | 1602 | 1831 | 2 |
 
 | Org | User | Last activity |
 |---|---|---|
