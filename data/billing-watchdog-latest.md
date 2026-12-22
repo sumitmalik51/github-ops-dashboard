@@ -1,12 +1,12 @@
-## Billing watchdog — 2026-12-21
+## Billing watchdog — 2026-12-22
 
-**MTD net: $53099.22** (gross $81310.22) — yesterday: $4363.08 — GHEC seats: 240 — Copilot seats: 3438
+**MTD net: $57473.62** (gross $85964.21) — yesterday: $4371.9 — GHEC seats: 54 — Copilot seats: 3447
 
 ```
-ghec: $28176.58
-copilot: $24868.55
-codespaces: $35.06
-code_quality: $19.03
+ghec: $30489.97
+copilot: $26928.52
+codespaces: $35.14
+code_quality: $20
 actions: $0
 sandbox: $0
 ```
@@ -15,9 +15,9 @@ sandbox: $0
 
 | Destination | MTD net |
 |---|---|
-| **Total GitHub enterprise** | **$53821.80** |
-| → Our Azure sub (enterprise default) | $53099.22 |
-| → Cost centers (prepaid credit pools) | $722.58 |
+| **Total GitHub enterprise** | **$58276.20** |
+| → Our Azure sub (enterprise default) | $57473.62 |
+| → Cost centers (prepaid credit pools) | $802.58 |
 
 #### Credit-pool burn-down
 
@@ -27,25 +27,25 @@ sandbox: $0
 | PPCC2500 | $0 | $0.00 | 0% | $0 | — |
 | PPCC3000 | $0 | $0.00 | 0% | $0 | — |
 | PPCC7500 | $0 | $0.00 | 0% | $0 | — |
-| SEOUL | $0 | $722.58 | 0% | $0 | — |
+| SEOUL | $0 | $802.58 | 0% | $0 | — |
 
 ### ⚙️ Actions consumption by org (MTD)
 
 | Org | Minutes | Gross |
 |---|---|---|
-| CL-Labs-04 | 10027.2 | $60.4 |
-| Cloudlabs-Enterprises | 473 | $2.84 |
-| Cloudlabs-GH-Copilot | 296 | $1.78 |
+| CL-Labs-04 | 10066.2 | $60.64 |
+| Cloudlabs-Enterprises | 478 | $2.87 |
+| Cloudlabs-GH-Copilot | 313 | $1.88 |
 | ghas-bootcamp-20261202-2498099 | 4 | $0.02 |
 | CL-odl-user-2459088 | 0 | $0 |
 
 ### 👤 Identity & licenses
 
-SCIM-provisioned identities: **1037** — active licenses: **240** — inactive/suspended (est.): **797**
+SCIM-provisioned identities: **855** — active licenses: **54** — inactive/suspended (est.): **801**
 
 ### 🚨 Alerts
-- Yesterday (2026-12-20) net spend $4363.08 exceeds DAILY_LIMIT $2500
-- Month-to-date net spend $53099.22 exceeds MTD_LIMIT $40000
+- Yesterday (2026-12-21) net spend $4371.9 exceeds DAILY_LIMIT $2500
+- Month-to-date net spend $57473.62 exceeds MTD_LIMIT $40000
 - Unknown org detected (matches no known pattern): CL-odl-user-2459088
 - Unknown org detected (matches no known pattern): devops-org-20261125-2485852
 - Unknown org detected (matches no known pattern): PPCC-Workshop
